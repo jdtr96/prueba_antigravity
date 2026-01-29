@@ -1,0 +1,12 @@
+db.sqlite3
+.env
+celerybeat-schedule
+celerybeat-schedule-shm
+celerybeat-schedule-wal
+__pycache__
+.venv       
+.vscode
+.DS_Store
+.env
+.env.local
+.env.prod
